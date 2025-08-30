@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продажа</title>
+    <script src="script.js" async defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="privet">
+          <p>Онлайн пользователей: 450</p>
+          <p>Новых заказов: 5</p>
+        </div>
+          <div id="div_column">
+            <div id="div_row2">
+              <a href="index.html">SweetHome</a>
+            </div>
+            <div class="d1">
+              <form class="search">
+              <input type="text" placeholder="Искать здесь...">
+              <button type="submit"></button>
+              </form>
+            </div>
+              
+  
+              <div id="div_row">
+                  <input type="button" value="Войти" onclick="location.href='authorization.html'">
+                  <input type="button" value="Зарегистрироваться" onclick="location.href='registration.html'">
+              </div>
+          </div>
+      </header>
+      <section>
+        <ul class="nav">
+            <li><a  href="аренда.html">Аренда</a></li>
+            <li><a href="продажа.html">Продажа</a></li>
+            <li><a href="новостройки.html">Новостройки</a></li>
+            <li><a href="ипотека.html">Ипотека</a></li>
+          </ul>
+    </section>
+    
+    
+      <section class="sect1">
+        <div class="quick-search">
+          <div id="div_row">
+            <h1>Быстрый поиск недвижимости</h3>
+          </div>
+            <form>
+              <div class="div_center">
+                <select id="operation" name="operation" >
+                  <option  selected disabled hidden>Операция</option>
+                  <option value="Купить" >Купить</option>
+                  <option value="Снять" >Снять</option>
+                  <option value="Посуточно">Посуточно</option>
+                </select>
+                
+                <select id="operation" name="property-type">
+                  <option  selected disabled hidden>Тип недвижимости</option>
+                  <option value="Квартира">Квартира</option>
+                  <option value="Комната">Комната</option>
+                  <option value="Дом">Дом</option>
+                  <option value="Участок">Участок</option>
+                  <option value="Гараж или машиноместо">Гараж или машиноместо</option>
+                  <option value="Коммерческая недвижимость">Коммерческая недвижимость</option>
+                </select>  
+              </div>
+              
+              <br>
+
+              <div class="div_center">
+                <label for="square">Площадь:</label>
+                <!-- <br> -->
+                <input type="number" id="operation"  name="square" min="0" max="10000">
+                <select id="operation">
+                  <option value="м²">м²</option>
+                  <option value="км²">км²</option>
+                </select>
+              </div>
+              
+              
+              <br>
+              
+              <div class="div_center">
+                <label for="price-from">Цена:</label>
+              
+                <div class="div_row">
+                  <span style="margin: 0px 5px;"> от</span>
+                  <input type="number" id="operation" name="price-from" min="0">
+                  <span style="margin: 0px 10px;"> до</span> 
+                  <input type="number" id="operation" name="price-to" min="0">
+                  <span style="margin: 0px 10px;"> руб.</span> 
+                </div>
+              </div>
+              
+              <br>
+             
+              <div class="div_center1">
+                <input type="radio"><label>Все</label>
+                <input type="radio"><label>Новостройка</label>
+                <input type="radio"><label>Вторичка</label>
+                <div style="margin-left: 10px;">
+                  <label>Показать на карте:</label>
+                  <input type="checkbox" id="show-map" name="show-map">
+                </div>
+              </div>
+
+              <DIV class="div_center">
+                <input type="submit"  value="Найти" id="btn">
+              </DIV>
+              
+                            
+              
+            </form>
+          </div>
+    </section>
+    
+    <div class="div_center2">
+      <div class="div_column">
+        <h1 id="zag">Продажа недвижимости</h1>
+        <div class="container">
+          <div class="card">
+            <div class="image">
+              <img src="image/Большое Путилково.jpg" alt="" />
+            </div>
+            <h1>ЖК «Большое Путилково»</h1>
+            <p>Cтудии от 21 кв. м от 5,2 млн ₽ <br>Дата добавления: 26.05.23</p>
+            
+          </div>
+          <div class="card">
+            <div class="image">
+             <img src="image/Прибрежный Парк.jpg" alt="" />
+            </div>
+            <h1>ЖК «Прибрежный Парк»</h1>
+            <p>1-комн. от 31 кв. м от 7,1 млн ₽<br>Дата добавления: 26.05.23</p>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="image/pexels-the-lazy-artist-gallery-1642125.jpg" alt="" />
+            </div>
+            <h1>ЖК «Горки Парк»</h1>
+            <p>2-комн. от 30 кв. м от 7,1 млн ₽<br>Дата добавления: 26.05.23</p>        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    <footer class="footer" style="margin-top: 20%;">
+        <div class="waves">
+          <div class="wave" id="wave1"></div>
+          <div class="wave" id="wave2"></div>
+          <div class="wave" id="wave3"></div>
+          <div class="wave" id="wave4"></div>
+        </div>
+        <ul class="social-icon">
+          <li class="social-icon__item"><a class="social-icon__link" href="#">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a></li>
+          <li class="social-icon__item"><a class="social-icon__link" href="#">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a></li>
+          <li class="social-icon__item"><a class="social-icon__link" href="#">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a></li>
+          <li class="social-icon__item"><a class="social-icon__link" href="#">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a></li>
+        </ul>
+        <ul class="menu">
+          <li class="menu__item"><a class="menu__link" href="#">О нас</a></li>
+          <li class="menu__item"><a class="menu__link" href="#">Контакты</a></li>
+          <li class="menu__item"><a class="menu__link" href="#">Партнерская программа</a></li>
+          <li class="menu__item"><a class="menu__link" href="#">Вопрос-ответ</a></li>  
+        </ul>
+        <p>&copy;2023 SweetHome | Email: info@company.com | Phone: +8 999 162 1557</p>
+        <div class="social-links">
+          <ul class="social">
+            <li><a href="#"><img src="image/premium-icon-facebook-4494475.png" class="fa fa-facebook"></i></a></li>
+            <li><a href="#"><img src="image/premium-icon-telegram-4401433.png" class="fa fa-twitter"></i></a></li>
+            <li><a href="#"><img src="image/free-icon-instagram-2111463.png" class="fa fa-instagram"></i></a></li>
+            <li><a href="#"><img src="image/premium-icon-vkontakte-4494517.png" class="fa fa-vk"></i></a></li>
+          </ul>
+        </div>
+        <div class="app-download">
+          <a href="#"><img src="image/app-store.png"></a>
+          <a href="#"><img src="image/google-play.png"></a>
+        </div>
+      </footer>
+</body>
+</html>

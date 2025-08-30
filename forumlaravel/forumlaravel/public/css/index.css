@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #242323;
+}
+
+/* HEADER START */
+
+header{
+    display: flex;
+    padding: auto auto;
+    height: 10dvh;
+    background-color: #121212;
+    color: whitesmoke;
+    justify-content: space-between;
+}
+
+.main-header{
+    color: whitesmoke;
+    margin: auto 3dvh;
+}
+
+.main-header-link{
+    color: whitesmoke;
+    text-decoration: none;
+    margin: auto 3dvh;
+}
+
+.main-nav{
+    display: flex;
+    justify-content: space-around;
+    width: 40dvh;
+    margin: auto 40dvh;
+}
+.main-nav a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.main-nav a:hover{
+    color: whitesmoke;
+    text-decoration: underline;
+}
+
+header form{
+    margin: auto 5dvh;
+}
+
+.bordered-button{
+    border: #036e01 2px solid;
+    border-radius: 10px;
+    padding: 1dvh 2dvh;
+    background: none;
+    color: whitesmoke;
+}
+
+.backgrounded-button{
+    border: none;
+    border-radius: 10px;
+    padding: 1dvh 2dvh;
+    background: #036e01;
+    color: whitesmoke;
+}
+
+.button-link{
+    color: whitesmoke;
+    text-decoration: none;
+    margin: auto 0;
+}
+
+/* HEADER END */
+
+/* MAIN START */
+
+.sub-header{
+    color: whitesmoke;
+    margin: 2dvh;
+    text-align: center;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+}
+
+.users-active{
+    background-color: #121212;
+    color: whitesmoke;
+    padding: 2dvh 3dvh;
+    margin: 10dvh 0;
+    height: 25dvh;
+}
+
+.active-user-block{
+    margin: 2dvh 0;
+}
+
+.main-theme-block{
+    width: 50%;
+    color: whitesmoke;
+}
+
+.main-theme-block a{
+    margin: 0 40%;
+    text-decoration: underline;
+}
+
+.theme-block{
+    margin-top: 5dvh;
+    padding: 0 2dvh;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+}
+
+.theme-block p{
+    margin: auto 0;
+}
+.theme-block div p{
+    margin: 2dvh 0;
+}
+
+a{
+    color: whitesmoke;
+}
+
+/* MAIN END */
+
+/* .main-img{
+    margin: auto 0;
+    width: 15%;
+    height: 70%;
+} */

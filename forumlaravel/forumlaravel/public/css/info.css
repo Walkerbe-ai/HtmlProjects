@@ -1,0 +1,14 @@
+.main-info-block{
+    margin: 6dvh auto;
+    width: 60%;
+    color: whitesmoke;
+}
+
+.main-info-block h2{
+    margin-top: 2dvh;
+    text-align: center;
+}
+
+.main-info-block p{
+    text-align: center;
+}

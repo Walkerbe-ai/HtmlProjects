@@ -1,0 +1,60 @@
+h2{
+    text-align: center;
+}
+
+form{
+    margin: 2dvh auto;
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+}
+
+label{
+    margin: auto 0;
+}
+
+select{
+    border-radius: 10px;
+    padding:0.5dvh 1dvh;
+}
+body{
+    color: whitesmoke;
+}
+
+main{
+    margin: 5dvh 20dvh;
+}
+
+.top-div{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+hr{
+    margin: 5dvh 0;
+}
+
+form input{
+    margin: 1dvh 6dvh;
+    border-radius: 10px;
+    border: none;
+    padding: 1dvh 2dvh;
+}
+
+.comment-block{
+    height: 10dvh;
+    display: flex;
+    justify-content: space-between;
+    margin: 4dvh 0;
+}
+
+.comment-block div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.comment-block .created-time{
+    opacity: 70%;
+}
